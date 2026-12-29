@@ -1,0 +1,8 @@
+name: Liminal
+version: '1.0'
+main: lim.Liminal
+api-version: '1.21.11'
+commands:
+  lim:
+    description: Лиминальные измерения
+    usage: /lim exit | /lim tp <1-30> | /lim list
